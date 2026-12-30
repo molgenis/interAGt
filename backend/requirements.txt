@@ -4,7 +4,7 @@ keyring==25.7.0
 numpy==2.5.1
 pandas==3.0.3
 plotly==6.9.0
-pyarrow==24.0.0
+pyarrow==26.0.1
 pydantic==2.13.4
 pywebview==6.2.1
 requests==2.34.2
